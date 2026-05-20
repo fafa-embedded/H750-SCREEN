@@ -29,6 +29,8 @@
 #include <time.h>
 #include <sys/time.h>
 #include <sys/times.h>
+//123
+//
 
 
 /* Variables */
@@ -43,6 +45,7 @@ char **environ = __env;
 /* Functions */
 void initialise_monitor_handles()
 {
+  
 }
 
 int _getpid(void)
