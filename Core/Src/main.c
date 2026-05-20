@@ -57,7 +57,7 @@ static void MPU_Config(void);
 
 /* Private user code ---------------------------------------------------------*/
 /* USER CODE BEGIN 0 */
-
+extern int a;
 /* USER CODE END 0 */
 
 /**
